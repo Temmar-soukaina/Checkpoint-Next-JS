@@ -1,0 +1,4 @@
+.card { background: var(--panel); border: 1px solid #1f274a; border-radius: 12px; overflow: hidden; display: flex; flex-direction: column; }
+.body { padding: 1rem; }
+.meta { display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: 0.9rem; margin-top: 0.5rem; }
+.link { color: var(--accent); }

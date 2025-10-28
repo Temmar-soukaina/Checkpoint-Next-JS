@@ -1,0 +1,10 @@
+.hero { background: linear-gradient(180deg, rgba(124,156,255,0.08), rgba(0,0,0,0)); border: 1px solid #1f274a; border-radius: 16px; padding: 2rem; }
+.heroContent { display: grid; grid-template-columns: 1fr auto; gap: 2rem; align-items: center; }
+.accent { color: var(--accent); }
+.meta { color: var(--muted); font-size: 0.9rem; }
+.avatarWrap { border-radius: 50%; overflow: hidden; border: 2px solid #1f274a; width: 180px; height: 180px; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card { background: var(--panel); border: 1px solid #1f274a; border-radius: 12px; overflow: hidden; color: var(--text); display: block; }
+.cardBody { padding: 0.75rem 1rem 1rem; }
+.card h3 { margin: 0.25rem 0; }

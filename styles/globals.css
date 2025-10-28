@@ -1,0 +1,19 @@
+:root {
+  --bg: #0b1020;
+  --panel: #121833;
+  --text: #e7e9ee;
+  --muted: #a6accd;
+  --accent: #7c9cff;
+}
+
+html, body, #__next { height: 100%; }
+html, body { padding: 0; margin: 0; background: var(--bg); color: var(--text); }
+* { box-sizing: border-box; }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+h1, h2, h3 { margin: 0 0 0.5rem; }
+p { margin: 0.5rem 0 1rem; color: var(--muted); }
+
+section { margin: 2rem 0; }
